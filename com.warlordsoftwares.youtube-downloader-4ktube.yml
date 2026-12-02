@@ -127,4 +127,4 @@ modules:
     sources:
       - type: archive
         url: https://warlordsoftwares.com/static/app_builds/flatpak/FLATPAK_4KTUBE.tar.gz
-        sha256: 22c9e4a0541e4d9d9279fce5b25749251ea3672017e1aa29a208c357e6a2bc8f
+        sha256: 48204114ea242f309e1eeabed95c1bad369ef815f677ff607d7f603dab4e8ec3
