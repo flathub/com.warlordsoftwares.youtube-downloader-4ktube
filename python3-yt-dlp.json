@@ -7,8 +7,8 @@
     "sources": [
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/99/70/b68285a2d10619cdf0202afbf50c3c12d8ebb8805478993027b7206975ce/yt_dlp-2026.11.24.232653.dev0-py3-none-any.whl",
-            "sha256": "d9efc48001599179033cf97b9cb2c268be52eea10d068cb7a54e19f70aed7bf8"
+            "url": "https://files.pythonhosted.org/packages/78/4e/69dfa37559625773f6765d4307ae25ed8a8d8121e6c1a672daff488e0405/yt_dlp-2026.12.2.20153.dev0-py3-none-any.whl",
+            "sha256": "c3e6334a7de30f4d726146892283ad87be5362ccd6290453be1732cd793af058"
         }
     ]
 }
